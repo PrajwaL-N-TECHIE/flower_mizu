@@ -1,0 +1,599 @@
+[
+ {
+  "lang": "English",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Hindi",
+  "text": "मिज़भा फ़ातिमा",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Bengali",
+  "text": "মিজভা ফাতিমা",
+  "font": "bengali"
+ },
+ {
+  "lang": "French",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Spanish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Portuguese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Italian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "German",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Japanese",
+  "text": "ミズバ・ファティマ",
+  "font": "jp"
+ },
+ {
+  "lang": "Korean",
+  "text": "미즈바 파티마",
+  "font": "kr"
+ },
+ {
+  "lang": "Chinese (Simplified)",
+  "text": "米兹巴·法蒂玛",
+  "font": "sc"
+ },
+ {
+  "lang": "Arabic",
+  "text": "ميزبها فاطمة",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Russian",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Thai",
+  "text": "มิซบา ฟาติมา",
+  "font": "thai"
+ },
+ {
+  "lang": "Greek",
+  "text": "Μίζμπα Φάτιμα",
+  "font": "greek"
+ },
+ {
+  "lang": "Dutch",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Indonesian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Chinese (Traditional)",
+  "text": "米茲巴·法蒂瑪",
+  "font": "tc"
+ },
+ {
+  "lang": "Marathi",
+  "text": "मिझभा फातिमा",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Nepali",
+  "text": "मिज्भा फातिमा",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Tamil",
+  "text": "மிஸ்பா பாத்திமா",
+  "font": "tamil"
+ },
+ {
+  "lang": "Telugu",
+  "text": "మిజ్భా ఫాతిమా",
+  "font": "telugu"
+ },
+ {
+  "lang": "Gujarati",
+  "text": "મિઝભા ફાતિમા",
+  "font": "gujarati"
+ },
+ {
+  "lang": "Kannada",
+  "text": "ಮಿಜ್ಭಾ ಫಾತಿಮಾ",
+  "font": "kannada"
+ },
+ {
+  "lang": "Malayalam",
+  "text": "മിസ്ബ ഫാത്തിമ",
+  "font": "malayalam"
+ },
+ {
+  "lang": "Punjabi",
+  "text": "ਮਿਜ਼ਭਾ ਫਾਤਿਮਾ",
+  "font": "gurmukhi"
+ },
+ {
+  "lang": "Odia",
+  "text": "ମିଜଭା ଫାତିମା",
+  "font": "oriya"
+ },
+ {
+  "lang": "Urdu",
+  "text": "مزبھا فاطمہ",
+  "font": "urdu",
+  "rtl": true
+ },
+ {
+  "lang": "Persian",
+  "text": "میزبها فاطمه",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Hebrew",
+  "text": "מיזבהא פאטימה",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Sinhala",
+  "text": "මිස්බා ෆාතිමා",
+  "font": "sinhala"
+ },
+ {
+  "lang": "Khmer",
+  "text": "មីសបា ហ្វាទីម៉ា",
+  "font": "khmer"
+ },
+ {
+  "lang": "Armenian",
+  "text": "Միզբհա Ֆաթիմա",
+  "font": "armenian"
+ },
+ {
+  "lang": "Georgian",
+  "text": "მიზბჰა ფათიმა",
+  "font": "georgian"
+ },
+ {
+  "lang": "Amharic",
+  "text": "ሚዝባ ፋቲማ",
+  "font": "ethiopic"
+ },
+ {
+  "lang": "Ukrainian",
+  "text": "Мізбха Фатіма",
+  "font": "latin"
+ },
+ {
+  "lang": "Kazakh",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Mongolian",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Vietnamese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Filipino",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Malay",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Swahili",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Zulu",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Polish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Czech",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Hungarian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Romanian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Swedish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Norwegian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Danish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Finnish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Icelandic",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Irish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Welsh",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Catalan",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Hawaiian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Māori",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Esperanto",
+  "text": "Mizbha Fatimo",
+  "font": "latin"
+ },
+ {
+  "lang": "Sanskrit",
+  "text": "मिज्भा फातिमा",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Assamese",
+  "text": "মিজভা ফাতিমা",
+  "font": "bengali"
+ },
+ {
+  "lang": "Korean (formal)",
+  "text": "미즈바 파티마님",
+  "font": "kr"
+ },
+ {
+  "lang": "Lao",
+  "text": "ມິສບາ ຟາຕິມາ",
+  "font": "lao"
+ },
+ {
+  "lang": "Burmese",
+  "text": "မစ်ဇ်ဘာ ဖာတီမာ",
+  "font": "myanmar"
+ },
+ {
+  "lang": "Pashto",
+  "text": "میزبه فاطمه",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Yiddish",
+  "text": "מיזבהאַ פֿאַטימאַ",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Afrikaans",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Albanian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Basque",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Belarusian",
+  "text": "Мізбха Фаціма",
+  "font": "latin"
+ },
+ {
+  "lang": "Bulgarian",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Croatian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Serbian",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Macedonian",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovak",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovenian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Estonian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Latvian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Lithuanian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Galician",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Luxembourgish",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Maltese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Scottish Gaelic",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Faroese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Breton",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Occitan",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Corsican",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "West Frisian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Yoruba",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Igbo",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Hausa",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Somali",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Xhosa",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Malagasy",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Kinyarwanda",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Tswana",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Shona",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Chichewa",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Lingala",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Wolof",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Oromo",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Azerbaijani",
+  "text": "Mizbha Fatimə",
+  "font": "latin"
+ },
+ {
+  "lang": "Uzbek",
+  "text": "Mizbha Fotima",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkmen",
+  "text": "Mizbha Fatyma",
+  "font": "latin"
+ },
+ {
+  "lang": "Kyrgyz",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Tatar",
+  "text": "Мизбха Фатима",
+  "font": "latin"
+ },
+ {
+  "lang": "Tajik",
+  "text": "Мизбха Фотима",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Kurmanji)",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Javanese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Sundanese",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Cebuano",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Samoan",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Tongan",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Fijian",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Haitian Creole",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Quechua",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Guarani",
+  "text": "Mizbha Fathima",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Sorani)",
+  "text": "میزبها فاتیمە",
+  "font": "arabic",
+  "rtl": true
+ }
+]
